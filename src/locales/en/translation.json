@@ -1,0 +1,21 @@
+{
+    "notes": "Notes",
+    "allNotes": "All Notes",
+    "list": "List",
+    "grid": "Grid",
+    "edit": "Edit",
+    "delete": "Delete",
+    "editNote": "Edit note",
+    "addNote": "Add note",
+    "title": "Title",
+    "content": "Content",
+    "cancel": "Cancel",
+    "change": "Edit",
+    "add": "Add",
+    "deleteNote": "Delete note?",
+    "confirmDelete": "Are you sure you want to delete note",
+    "noteEdited": "Note was edited",
+    "noteAdded": "Note added",
+    "minChars": "You need at least 3 characters",
+    "changed": "Edited"
+}
